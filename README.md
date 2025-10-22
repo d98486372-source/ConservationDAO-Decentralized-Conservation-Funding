@@ -1,4 +1,5 @@
 🌍 ConservationDAO: Decentralized Conservation Funding
+
 Welcome to ConservationDAO, a decentralized platform built on the Stacks blockchain to fund conservation projects transparently using tokenized shares and DAO governance. This project empowers donors to contribute to environmental causes, receive tokenized ownership, and participate in deciding how funds are allocated.
 ✨ Features
 
